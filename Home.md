@@ -8,7 +8,7 @@ Primeramente se mostrará una pantalla en la cual se deberá colocar un nombre p
 
 
 ## Secciones de código importantes 
-
+![]https://github.com/VKCB/Proyecto-2-Datos-I/blob/d8c38d81b506bbd0ce53a78c2d4e68c70dfe5399/Operaciones.jpeg 
 
 ## Algoritmos utilizados
 
