@@ -5,3 +5,12 @@ Este proyecto se basa en la creación de una pagina web la cual va a contener un
 Primeramente se mostrará una pantalla en la cual se deberá colocar un nombre para ser registrado y se deberá presionar el botón registra para proceder a la siguiente pantalla, seguidamente se mostraran los datos ingresados junto con la fecha y hora de ingreso, al presionar el botón siguiente se accederá a la calculadora en la cual se puede realizar la operación que desee.
 
 ## Diagrama de Clases
+
+
+## Secciones de código importantes 
+
+
+## Algoritmos utilizados
+
+
+## Errores y problemas del trabajo
