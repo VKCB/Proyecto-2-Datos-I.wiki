@@ -18,4 +18,14 @@ En esta clase lo que se hace es definir la función de los operadores (suma, res
 ![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/ConstructorTree.jpeg)
 ![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/Main.jpeg)
 
+
+Para la realización de este proyecto, se hizo uso del árbol de búsqueda binario, en este se hizo uso de varios algoritmos más como:
+-Infijo a Postfijo: Este algoritmo funciona para ordenar los operadores en la pila y los operandos en la salida, es el que lleva el control del ordenamiento de valores para convertir la expresión a postfijo.
+-ConstructTree: Algoritmo que crea el árbol, primero se crean los nodos hoja(Operandos) y luego se crea la raíz(Operador)
+-inOrder:Devuelve la expresión en notación infija
+
+
+
 ## Errores y problemas del trabajo
+
+-Para la construcción del árbol, tuvimos problemas al colocar y leer  la expresión 
