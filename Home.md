@@ -41,3 +41,6 @@ Para la realización de este proyecto, se hizo uso del árbol de búsqueda binar
 ## Errores y problemas del trabajo
 
 -Para la construcción del árbol, tuvimos problemas al colocar y leer  la expresión 
+
+
+-En la implementación de este se tuvieron varios problemas por lo que se acude al material de clases se ve que por medio de los stack se puede resolver.
