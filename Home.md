@@ -5,7 +5,7 @@ Este proyecto se basa en la creación de una pagina web la cual va a contener un
 Primeramente se mostrará una pantalla en la cual se deberá colocar un nombre para ser registrado y se deberá presionar el botón registra para proceder a la siguiente pantalla, seguidamente se mostraran los datos ingresados junto con la fecha y hora de ingreso, al presionar el botón siguiente se accederá a la calculadora en la cual se puede realizar la operación que desee.
 
 ## Diagrama de Clases
-
+![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/707029bd96a74e4af748bc7b6c4c5b15ae5cd375/Diagrama%20de%20Clases%20proyecto.jpeg)
 
 ## Secciones de código importantes 
 ![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/d8c38d81b506bbd0ce53a78c2d4e68c70dfe5399/Operaciones.jpeg) 
