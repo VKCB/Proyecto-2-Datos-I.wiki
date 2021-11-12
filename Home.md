@@ -13,6 +13,12 @@ Primeramente se mostrará una pantalla en la cual se deberá colocar un nombre p
 
 En esta clase lo que se hace es definir la función de los operadores (suma, resta, multiplicación y división).Esta básicamente lo que dice que que al seleccionar uno de los operadores el programa los va a ejecutar según sea su función 
 
+
+![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/0f7a1bdfef2d65d7f3ae3145d764f51ff4276e35/codigo%20csv.jpeg)
+
+
+En esta clase se crea la escritura para el archivo csv, para que este se guarde en el documento se copia la ruta del documento en el codigo y es de esta manera en la cual se guardan lo introducido.
+
 ## Algoritmos utilizados
 ![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/Nodo.jpeg)
 ![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/ConstructorTree.jpeg)
