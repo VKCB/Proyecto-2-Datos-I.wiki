@@ -14,6 +14,8 @@ Primeramente se mostrará una pantalla en la cual se deberá colocar un nombre p
 En esta clase lo que se hace es definir la función de los operadores (suma, resta, multiplicación y división).Esta básicamente lo que dice que que al seleccionar uno de los operadores el programa los va a ejecutar según sea su función 
 
 ## Algoritmos utilizados
-
+![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/Nodo.jpeg)
+![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/ConstructorTree.jpeg)
+![](https://github.com/VKCB/Proyecto-2-Datos-I/blob/89581d26a4e6255ff760c1472f89a946648e393b/Main.jpeg)
 
 ## Errores y problemas del trabajo
